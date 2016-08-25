@@ -1,13 +1,30 @@
 # Main intro 
 
-
 # His story
 
-## Hostel
+   ## Hostel
+
+    * Platformer
+    * Chugun/Viktorivna Boss
+
+   ## Univ
+
+    * Intro
+    * Platformer
+    * Kryvyi
 
 # Her story
 
-## Hostel
+   ## Hostel
+
+    * Platformer
+    * Jam Boss
+
+   ## Univ
+
+    * Intro
+    * Platformer
+    * Karnaukh
 
 # Epilog
 
