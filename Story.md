@@ -1,9 +1,12 @@
 # Main intro 
+They love each other and we will talk how it starts.
+This is the story of their life.  
 
 # His story
 
 ## Hostel
 
+* Inro
 * Platformer
 * Chugun/Viktorivna Boss
 
@@ -17,6 +20,7 @@
 
 ## Hostel
 
+* Intro (Globus of Ukraine)
 * Platformer
 * Jam Boss
 
