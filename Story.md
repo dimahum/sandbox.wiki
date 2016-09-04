@@ -77,7 +77,7 @@ And did everything to became closer to him.
 # Epilog
 
 Finally, they united again in Europe. 
-Make a wedding. 
+Make a wedding in Ukraine. 
 And this is a very beginning of their story.
 
 # Fireworks
