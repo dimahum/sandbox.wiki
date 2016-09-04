@@ -3,7 +3,7 @@ It would be the story about the boy and the girl who find each other.
 And we start from very beginning
 # His story
 
-## Hostel
+### Hostel
 
 * Inro
 
@@ -15,7 +15,7 @@ He had some other deals.
 * Platformer
 * Chugun/Viktorivna Boss
 
-## Univ
+### Univ
 
 * Intro
 
@@ -26,7 +26,7 @@ But he had to defeat his demons and finish the study.
 * Platformer
 * Kryvyi
 
-## Work (Samsung/Playtech)
+### Work (Samsung/Playtech)
 
 * Intro
 
@@ -39,7 +39,7 @@ And did everything to became closer to her.
 
 # Her story
 
-## Hostel
+### Hostel
 
 * Intro (Globus of Ukraine)
 
@@ -51,7 +51,7 @@ She had some other deals.
 * Platformer
 * Jam Boss
 
-## Univ
+### Univ
 
 * Intro
 
@@ -62,7 +62,7 @@ But she had to defeat her demons.
 * Platformer
 * Karnaukh
 
-## The Czech Republic
+### The Czech Republic
 
 * Intro
 
