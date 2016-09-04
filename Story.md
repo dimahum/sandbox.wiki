@@ -82,4 +82,4 @@ And this is a very beginning of their story.
 
 # Fireworks
 
-
+![](https://www.cesarsway.com/sites/newcesarsway/files/styles/large_article_preview/public/How-to-keep-your-dog-safe-and-at-ease-when-the-fireworks-start.jpg?itok=o-iq59MA)
